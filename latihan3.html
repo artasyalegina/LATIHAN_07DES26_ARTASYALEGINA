@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // //INI NO 3//
+        // function cekLampu (){
+
+        // let lampu = Number (prompt("masukan posisi saklar lampu (contoh: 0 (ON) sementara 1 (OFF))"));
+
+        // if (lampu == 0){
+        //     return("Kondisi OFF")
+        // } else if (lampu == 1){
+        //     return("Kondisi ON")
+        // } else {
+        //     throw new Error("angka tidak dikenal");
+        // }
+
+        // }
+        // try {
+        //     alert(cekLampu());
+        // } catch (err){
+        //     alert(err.message);
+        // } finally {
+        //     alert ("pengecekan saklar lampu telah selesai")
+        // }
+
+        // //INI NO 4//
+        // let barang = Number (prompt("masukan harga barang 1"));
+        // let Barang = Number (prompt("masukan harga barang 2"));
+        // let BARANG = Number (prompt("masukan harga barang 3"));
+        // let total = barang + Barang + BARANG;
+        
+        
+        // if ( total > 100000){
+        //     alert (`diberi potongan 10% dari total harga ${total}`)
+        // } else {
+        //     alert ("tidak diberi potongan 10% dari total harga")
+        // }
+
+        //ini yg menggunakan looping//
+
+        let barang;
+        let total = 0;
+
+        for (let i = 1; i <= 3; i++){
+        barang = Number (prompt("masukan harga barang ke- " + i));
+        total = total + barang;
+    }
+
+    if (total > 100000){
+            alert (`diberi potongan 10% dari total harga ${total}. Total harga setelah potongan menjadi ${total * 10/100}`)
+        } else {
+            alert ("tidak diberi potongan 10% dari total harga")
+        }
+
+        // //ini no 5//
+        let jam = Number (prompt("masukan jam"));
+
+        if (jam < 6){
+            alert ("gaji lembur Rp. 100.000,00")
+        } else if (jam == 6){
+            alert ("gaji lembur Rp. 200.000,00")
+        } else if (jam > 6){
+            alert ("gaji lembur Rp. 300.000,00")
+        }
+
+        //ini yang pakai error handling//
+        function cekAngka(){
+        let jam = Number (prompt("masukan jam"));
+
+        if (jam < 6){
+            return ("gaji lembur Rp. 100.000,00")
+        } else if (jam == 6){
+            return ("gaji lembur Rp. 200.000,00")
+        } else if (jam > 6){
+            throw new Error ("gaji lembur Rp. 300.000,00")
+        }
+        }
+
+        try {
+            alert (cekAngka());
+        } catch (err){
+            alert(err.message)
+        } finally {
+            alert("Pengecekan angka harga telah selesai! selamat!")
+        }
+
+        // //ini soal no 6//
+        // let tinggi_air = parseFloat (prompt("masukan tinggi air"));
+
+        // if (tinggi_air <= 500.1){
+        //     alert ("AMAN")
+        // } else if (tinggi_air >= 500.1 && tinggi_air <= 600.0){
+        //     alert ("WASPADA")
+        // } else if (tinggi_air <= 650.0 && tinggi_air >= 600.1) {
+        //     alert ("SIAGA 2")
+        // } else if (tinggi_air > 650){
+        //     alert ("SIAGA 1")
+        // }
+    </script>
+</body>
+</html>
